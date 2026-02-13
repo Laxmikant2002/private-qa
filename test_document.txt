@@ -1,0 +1,7 @@
+This is a sample text document for testing the Private Knowledge Q&A system.
+
+It contains multiple paragraphs to test the chunking functionality.
+
+The system should be able to process this text, create embeddings, and allow users to ask questions about the content.
+
+This is the third paragraph with some additional information about how the RAG system works with vector databases and language models.

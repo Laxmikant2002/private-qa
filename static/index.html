@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Private Knowledge Q&A</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <!-- Header spanning full width -->
+    <header class="header">
+      <div class="header-content">
+        <h1>Private Knowledge Q&A</h1>
+        <div id="health-status" class="health-badge">
+          <div class="spinner"></div>
+          <span>Loading...</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 2-column layout -->
+    <div class="dashboard">
+      <!-- Left Sidebar -->
+      <aside class="sidebar">
+        <!-- Upload Section -->
+        <section class="upload-section">
+          <h2>Upload Documents</h2>
+          <div class="upload-zone" id="uploadZone">
+            <div class="upload-icon">+</div>
+            <p class="upload-text">Drag & drop documents here</p>
+            <p class="upload-subtext">Supports .txt, .pdf, .doc, .docx files</p>
+            <input
+              type="file"
+              id="fileInput"
+              class="file-input"
+              multiple
+              accept=".txt,.pdf,.doc,.docx"
+            />
+          </div>
+          <div id="uploadStatus" class="upload-status"></div>
+        </section>
+
+        <!-- Documents Section -->
+        <section class="documents-section">
+          <h2>Your Documents</h2>
+          <div id="docGrid" class="doc-grid">
+            <div class="empty-state">
+              <div class="empty-icon">[ ]</div>
+              <p>No documents yet</p>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Main Workspace -->
+      <main class="workspace">
+        <section class="chat-section">
+          <!-- Chat Messages Area -->
+          <div id="chatMessages" class="chat-messages">
+            <div class="welcome-message">
+              <h3>Private Knowledge Q&A</h3>
+              <p>Upload a document, then ask questions about it.</p>
+            </div>
+          </div>
+
+          <!-- Chat Input Area -->
+          <div class="chat-input-area">
+            <input
+              type="text"
+              id="questionInput"
+              class="question-input"
+              placeholder="Ask anything about your documents..."
+              autocomplete="off"
+            />
+            <button id="askButton" class="ask-button" onclick="askQuestion()">
+              <span class="button-icon">&gt;</span>
+              <span class="button-text">Send</span>
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>
